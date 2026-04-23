@@ -1,0 +1,11 @@
+Patient_ID,Age,Gender,Region,Disease,Hospital_Visits,Treatment_Cost,Risk_Level
+1,65,Male,Europe,Diabetes,5,12000,High
+2,45,Female,USA,Hypertension,3,8000,Medium
+3,70,Male,Europe,Cardio,6,15000,High
+4,30,Female,Asia,Flu,1,2000,Low
+5,55,Male,USA,Diabetes,4,10000,Medium
+6,60,Female,Europe,Cardio,5,14000,High
+7,40,Male,Asia,Flu,2,3000,Low
+8,50,Female,USA,Hypertension,3,9000,Medium
+9,68,Male,Europe,Cardio,6,16000,High
+10,35,Female,Asia,Flu,1,2500,Low
